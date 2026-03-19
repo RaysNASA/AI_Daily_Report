@@ -1,0 +1,5 @@
+PyQt6==6.7.0
+PyQt6-WebEngine==6.7.0
+SQLAlchemy==2.0.36
+requests==2.32.3
+pyinstaller==6.10.0
